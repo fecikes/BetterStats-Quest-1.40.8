@@ -4,7 +4,7 @@
 
 Previous best in the pause menu, plus a live miss / bad cut counter for Beat Saber on Quest.
 
-<img src="cover.jpg" alt="BetterStats" width="256">
+<img src="readme-cover.png" alt="BetterStats" width="360">
 
 - **Game version:** Beat Saber **1.40.8_7379** (other versions are not supported)
 - **Headset:** Quest. Only tested on **Quest 3**
@@ -69,4 +69,4 @@ GitHub Actions builds the `.qmod`. Locally: `qpm restore`, then `qpm s qmod`.
 
 [MIT](LICENSE): use it, change it, share it.
 
-This is an unofficial fan mod, not affiliated with or endorsed by Beat Games or Meta.
+The code was written with Claude (AI). This is an unofficial fan mod, not affiliated with or endorsed by Beat Games, Meta or Anthropic.

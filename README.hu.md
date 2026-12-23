@@ -4,7 +4,7 @@
 
 Előző legjobb eredmény a pause menüben, plusz élő miss / bad cut számláló Beat Saberhez, Questre.
 
-<img src="cover.jpg" alt="BetterStats" width="256">
+<img src="readme-cover.png" alt="BetterStats" width="360">
 
 - **Játékverzió:** Beat Saber **1.40.8_7379** (más verziót nem támogat)
 - **Headset:** Quest. Csak **Quest 3**-on teszteltük
@@ -70,4 +70,4 @@ A `.qmod`-ot a GitHub Actions építi. Helyben: `qpm restore`, majd `qpm s qmod`
 
 [MIT](LICENSE): használd, alakítsd, add tovább.
 
-Nem hivatalos rajongói mod, nem áll kapcsolatban a Beat Gamesszel vagy a Metával.
+A kód Claude (AI) segítségével készült. Nem hivatalos rajongói mod, nem áll kapcsolatban a Beat Gamesszel, a Metával vagy az Anthropickal.
