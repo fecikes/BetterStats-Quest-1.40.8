@@ -16,8 +16,9 @@ namespace BetterStats::Tracker {
 namespace {
 
 constexpr int kColorNone = -1;       // bomba
-constexpr int kBurstSliderHead = 5;  // chain fej
-constexpr int kBurstSliderElement = 6;  // chain elem
+// NoteData.ScoringType (1.40.8). FIGYELEM: a 6 (ArcHeadArcTail) SIMA jegyzet, számolni kell.
+constexpr int kChainLink = 5;
+constexpr int kChainLinkArcHead = 8;
 
 int g_misses = 0;
 int g_badCuts = 0;
@@ -44,7 +45,7 @@ bool Count(ScoringElement* element) {
   if (!noteData) return false;
   if (noteData->colorType.value__ == kColorNone) return false;
   const int scoringType = noteData->scoringType.value__;
-  if (scoringType == kBurstSliderHead || scoringType == kBurstSliderElement) return false;
+  if (scoringType == kChainLink || scoringType == kChainLinkArcHead) return false;
 
   if (il2cpp_utils::try_cast<BadCutScoringElement>(element)) {
     g_badCuts++;
