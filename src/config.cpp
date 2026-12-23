@@ -56,10 +56,10 @@ void ParseConfig(const std::string& text, Config& out) {
     else if (key == "showRank") out.showRank = ParseBool(value, out.showRank);
     else if (key == "showMissBad") out.showMissBad = ParseBool(value, out.showMissBad);
     else if (key == "belowLevelBar") out.belowLevelBar = ParseBool(value, out.belowLevelBar);
-    else if (key == "offsetY") out.offsetY = std::clamp(ParseFloat(value, out.offsetY), -30.0f, 30.0f);
+    else if (key == "pauseOffset") out.offsetY = std::clamp(ParseFloat(value, out.offsetY), -30.0f, 30.0f);
     else if (key == "fontSize") out.fontSize = std::clamp(ParseFloat(value, out.fontSize), 2.0f, 8.0f);
     else if (key == "liveCounts") out.liveCounts = ParseBool(value, out.liveCounts);
-    else if (key == "liveOffsetY") out.liveOffsetY = std::clamp(ParseFloat(value, out.liveOffsetY), -30.0f, 30.0f);
+    else if (key == "liveOffset") out.liveOffsetY = std::clamp(ParseFloat(value, out.liveOffsetY), -30.0f, 30.0f);
     else if (key == "liveSize") out.liveSize = std::clamp(ParseFloat(value, out.liveSize), 1.0f, 8.0f);
   }
 }
@@ -72,10 +72,10 @@ std::string SerializeConfig(const Config& c) {
   out << "showRank=" << (c.showRank ? 1 : 0) << "\n";
   out << "showMissBad=" << (c.showMissBad ? 1 : 0) << "\n";
   out << "belowLevelBar=" << (c.belowLevelBar ? 1 : 0) << "\n";
-  out << "offsetY=" << c.offsetY << "\n";
+  out << "pauseOffset=" << c.offsetY << "\n";
   out << "fontSize=" << c.fontSize << "\n";
   out << "liveCounts=" << (c.liveCounts ? 1 : 0) << "\n";
-  out << "liveOffsetY=" << c.liveOffsetY << "\n";
+  out << "liveOffset=" << c.liveOffsetY << "\n";
   out << "liveSize=" << c.liveSize << "\n";
   return out.str();
 }

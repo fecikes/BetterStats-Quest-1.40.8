@@ -110,7 +110,8 @@ void UpdatePauseLabel(PauseMenuManager* menu) {
 
   if (!g_pauseLabel) g_pauseLabel = NewLabel(bar->get_transform());
   g_pauseLabel->set_text(text);
-  Place(g_pauseLabel.ptr(), cfg.belowLevelBar, cfg.offsetY, cfg.fontSize);
+  const float baseY = cfg.belowLevelBar ? 0.0f : kPauseBaseY;
+  Place(g_pauseLabel.ptr(), cfg.belowLevelBar, baseY + cfg.offsetY, cfg.fontSize);
   g_pauseLabel->get_gameObject()->SetActive(true);
 }
 
@@ -122,7 +123,7 @@ void CreateLiveLabel(ScoreUIController* controller) {
   if (!anchor) return;
 
   g_liveLabel = NewLabel(anchor->get_transform());
-  Place(g_liveLabel.ptr(), false, cfg.liveOffsetY, cfg.liveSize);
+  Place(g_liveLabel.ptr(), false, kLiveBaseY + cfg.liveOffsetY, cfg.liveSize);
   RefreshLiveLabel();
 }
 
