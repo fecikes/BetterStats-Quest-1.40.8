@@ -3,7 +3,7 @@
     {
       "defines": [
         "MOD_ID=\"betterstats\"",
-        "VERSION=\"0.2.4\"",
+        "VERSION=\"0.1.0\"",
         "__GNUC__",
         "__aarch64__"
       ],
@@ -15,8 +15,7 @@
         "${workspaceFolder}/shared", 
         "${workspaceFolder}",
         
-        "#{ndkpath}/**",
-        "${default}"
+                "${default}"
       ],
       "name": "Quest",
       "cStandard": "c11",
